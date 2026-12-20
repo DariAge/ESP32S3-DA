@@ -19,7 +19,7 @@ Incluye navegación modular mediante `lv_tabview` superior con dos pestañas (`C
         ├── ui_main.h/.c          # Init de I2C, CH422G, RGB, GT911, LVGL y TabView
         ├── ui_screen_control.h/.c
         └── ui_screen_status.h/.c
-
+```
 CONFIGURACIONES ADICIONALES PARA ARRANCAR:
 1) main/idf_component.yml
 	Descarga automáticamente LVGL v8.4, el port oficial de Espressif 
