@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "ui/ui_main.c"
+        "ui/ui_screen_control.c"
+        "ui/ui_screen_status.c"
+    INCLUDE_DIRS
+        "."
+        "ui"
+)
